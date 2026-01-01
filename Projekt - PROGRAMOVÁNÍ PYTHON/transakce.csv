@@ -1,0 +1,17 @@
+datum,typ,kategorie,castka
+2025-01-05,prijem,vyplata,35000
+2025-01-10,vydaj,najem,12000
+2025-01-15,vydaj,jidlo,1500
+2025-01-20,vydaj,internet,500
+2025-01-05,prijem,vyplata,35000
+2025-01-10,vydaj,najem,12000
+2025-01-15,vydaj,jidlo,1800
+2025-01-20,vydaj,internet,500
+2025-02-05,prijem,vyplata,35000
+2025-02-05,vydaj,škoda,15000
+2025-03-05,prijem,vyplata,35000
+2025-03-10,vydaj,najem,12000
+2025-03-15,vydaj,jidlo,1800
+2025-03-20,vydaj,internet,500
+2025-04-05,prijem,vyplata,35000
+2025-05-05,vydaj,škoda,15000
